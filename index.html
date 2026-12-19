@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarea 2do B</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: sans-serif;
+    }
+    video {
+      display: none;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    #btn-sorpresa {
+      padding: 18px 32px;
+      font-size: 20px;
+      font-weight: bold;
+      color: white;
+      background: #25D366;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="btn-sorpresa">Ver documento</button>
+  <video id="miVideo" src="ssstik.io_1797714798748.mp4" loop playsinline></video>
+
+  <script>
+    const video = document.getElementById('miVideo');
+    const boton = document.getElementById('btn-sorpresa');
+
+    boton.addEventListener('click', () => {
+      boton.style.display = 'none';
+      video.style.display = 'block';
+      video.volume = 1.0;
+      video.play();
+    });
+  </script>
+
+</body>
+</html>
